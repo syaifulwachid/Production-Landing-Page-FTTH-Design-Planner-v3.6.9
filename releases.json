@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T01:15:00Z",
+  "last_updated": "2026-11-29T01:29:00Z",
   "products": {
     "ftth_design_planner": {
       "name": "FTTH Design Planner",
@@ -52,7 +52,7 @@
       "latest_version": "1.38.0.0",
       "display_version": "v1.38.0",
       "release_date": "2026-11-29",
-      "download_url": "https://drive.google.com/file/d/1Ji97CtdkOTxCZDiJWDlAODgU2jO3CIun/view?usp=sharing",
+      "download_url": "https://drive.google.com/file/d/1HYw5hOefRZLFebKXjnlBmgIgUkwrc-7P/view?usp=sharing",
       "changelog": [
         "Geometri & Tema Visual Baru: Liquid Droplet Orbs (Tetesan Air), Starlight Galaxy Nodes (Bintang Kosmik), Diamond Crystal Nodes, Floating 3D Glass Orbs, serta 8 Preset Tema Modern (Cosmic Galaxy Nebula, Aqua Water Splash, Solar Flare Gold, Sakura Cyber Neon).",
         "Efek Animasi Partikel Interaktif 60fps: Mode partikel real-time Galaxy Nebula & Twinkling Starfield, Water Splash & Concentric Ripple Wave, serta Cyber Spark & Shockwave saat membuka menu, hover, dan eksekusi aksi.",
