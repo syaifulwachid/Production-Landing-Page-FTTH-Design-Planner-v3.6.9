@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T01:29:00Z",
+  "last_updated": "2026-11-29T05:15:00Z",
   "products": {
     "ftth_design_planner": {
       "name": "FTTH Design Planner",
@@ -49,17 +49,16 @@
     },
     "radial_menu": {
       "name": "RadialMenu Setup",
-      "latest_version": "1.38.0.0",
-      "display_version": "v1.38.0",
+      "latest_version": "1.39.0.0",
+      "display_version": "v1.39.0",
       "release_date": "2026-11-29",
       "download_url": "https://drive.google.com/file/d/1HYw5hOefRZLFebKXjnlBmgIgUkwrc-7P/view?usp=sharing",
       "changelog": [
+        "Built-in Driverless USB HID Hardware Unlock Engine: Membuka kunci tombol Sniper Key (F13 / 0x7C bebas aplikasi bawaan OS) & Fire Button (3x Burst) langsung ke chip mouse tanpa memerlukan instalasi driver bawaan mouse.",
+        "3-Layer Universal Extra Mouse Button Detection (>5 Tombol): Deteksi otomatis dan remapping untuk seluruh tombol ekstra mouse melalui Standard Mouse Hook + FireBurst Detector, Universal RawHID Differential Snapshot, serta Extended VirtualKey (F13–F24 & Companion Mouse Keyboard).",
         "Geometri & Tema Visual Baru: Liquid Droplet Orbs (Tetesan Air), Starlight Galaxy Nodes (Bintang Kosmik), Diamond Crystal Nodes, Floating 3D Glass Orbs, serta 8 Preset Tema Modern (Cosmic Galaxy Nebula, Aqua Water Splash, Solar Flare Gold, Sakura Cyber Neon).",
-        "Efek Animasi Partikel Interaktif 60fps: Mode partikel real-time Galaxy Nebula & Twinkling Starfield, Water Splash & Concentric Ripple Wave, serta Cyber Spark & Shockwave saat membuka menu, hover, dan eksekusi aksi.",
-        "Zero-Delay Polyphonic Audio Engine (< 0.15ms): Mesin sintesis suara 6-channel native waveOut real-time tanpa jeda dengan tema suara baru Water Droplet & Splash serta Galaxy Cosmic Synth.",
-        "In-App Ephemeral Auto-Updater: Unduh dan instal pembaruan langsung dari notifikasi aplikasi dengan penghapusan file installer sementara otomatis (tanpa menyisakan file offline installer di komputer).",
-        "Native Mouse Button Mapper & Mini Always On Top Tool: Pemetaan tombol mouse multi-layer (RawInput + WH_MOUSE_LL + RawHID) dengan mode toggle cerdas serta fitur pengunci jendela Always On Top.",
-        "DaviInstaller v1.38.0 & Proteksi Anti-REA Berlapis: Paket instalasi terenkripsi AES-256-GCM dengan sinkronisasi persetujuan lisensi Telegram otomatis 1-klik."
+        "Efek Animasi Partikel Interaktif 60fps & Zero-Delay Audio (< 0.15ms): Mode partikel real-time Galaxy Nebula & Water Splash serta mesin sintesis suara 6-channel native waveOut.",
+        "In-App Ephemeral Auto-Updater & Proteksi Anti-REA Berlapis: Unduh dan instal pembaruan langsung dari notifikasi aplikasi tanpa menyisakan file installer di komputer, dilengkapi enkripsi DaviInstaller v1.39.0 AES-256-GCM."
       ],
       "mandatory_update": false
     },
