@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T05:15:00Z",
+  "last_updated": "2026-11-29T05:27:00Z",
   "products": {
     "ftth_design_planner": {
       "name": "FTTH Design Planner",
@@ -52,7 +52,7 @@
       "latest_version": "1.39.0.0",
       "display_version": "v1.39.0",
       "release_date": "2026-11-29",
-      "download_url": "https://drive.google.com/file/d/1HYw5hOefRZLFebKXjnlBmgIgUkwrc-7P/view?usp=sharing",
+      "download_url": "https://drive.google.com/file/d/1d_4gQkYXtRTdSTAJeEmXEtkIssAe0sst/view?usp=sharing",
       "changelog": [
         "Built-in Driverless USB HID Hardware Unlock Engine: Membuka kunci tombol Sniper Key (F13 / 0x7C bebas aplikasi bawaan OS) & Fire Button (3x Burst) langsung ke chip mouse tanpa memerlukan instalasi driver bawaan mouse.",
         "3-Layer Universal Extra Mouse Button Detection (>5 Tombol): Deteksi otomatis dan remapping untuk seluruh tombol ekstra mouse melalui Standard Mouse Hook + FireBurst Detector, Universal RawHID Differential Snapshot, serta Extended VirtualKey (F13–F24 & Companion Mouse Keyboard).",
