@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-02T14:04:20Z",
+  "last_updated": "2026-12-02T16:47:00Z",
   "products": {
     "ftth_design_planner": {
       "name": "FTTH Design Planner",
-      "latest_version": "3.6.9.40",
-      "display_version": "v3.6.9 (r40)",
+      "latest_version": "3.6.9.41",
+      "display_version": "v3.6.9 (r41)",
       "release_date": "2026-12-02",
-      "download_url": "https://drive.google.com/file/d/1nAtJlcDwg_e3sFkl9vtygS4QV5Spnsis/view?usp=sharing",
+      "download_url": "https://drive.google.com/file/d/1CtyAlzeCI5VY4SK9tYWaI4tb8gWsyi0y/view?usp=sharing",
       "changelog": [
-        "Fitur Baru — Dual KMZ Export (Metadata + KMZ Clean Purger): Opsi menghasilkan 2 file KMZ sekaligus dalam 1 klik: versi standar dengan metadata CAD dan versi _clean.kmz tanpa ExtendedData/metadata berstandar Google Earth Pro (engine KMZ Metadata Purger) yang siap langsung lolos Web Validator.",
-        "Fitur Baru — Validasi Pra-Export KMZ (Preflight QA & Parameter Kontrak): Otomatis memeriksa keberadaan BOUNDARY CLUSTER, tiang duplikat, slack hanger duplikat, tiang tanpa label, kesesuaian label kontrak tiang (Baru vs Existing EMR/Partner), konflik folder/layer tiang (dilengkapi Auto-Fix & Zoom to Object), serta FAT tanpa tiang (Check Pole) sebelum export KMZ.",
-        "Perbaikan Kritis — Klasifikasi & Warna Tiang Existing KMZ Mode Cluster: Memperbaiki bug pembacaan XData 'EXISTING POLE EMR' dan pairing 1-to-1 blok tiang sehingga seluruh tiang existing kini otomatis masuk ke folder EXISTING POLE dengan simbol putih (#FFFFFF, scale 0.8, 100%) dan tidak lagi tertukar menjadi hijau (NEW POLE 7-4).",
-        "Fitur Baru — In-App Ephemeral Auto-Updater (Radial Menu Style): Unduh dan instal pembaruan langsung dari notifikasi aplikasi lengkap dengan progress bar real-time tanpa menyisakan file offline installer di komputer pengguna.",
-        "Fitur Baru — Parameter Kapasitas Splitter FAT untuk Simbol KMZ & Default Export Ringkas: Pengaturan khusus warna simbol segitiga FAT (16 Core = Kuning #FFFF00, 8 Core = Hijau #00FF00, serta 24/32/48 Core) serta default Export SHP & BOQ tidak tercentang agar export KMZ lebih cepat."
+        "Fitur Baru — Parameter Wavelength / Lambda (λ) Tabel FAT (1310 / 1490 / 1550 nm): Panjang gelombang tabel FAT kini dapat dikonfigurasi ke 1310 nm (0.35 dB/km), 1490 nm (0.25 dB/km), atau 1550 nm (0.22 dB/km) dengan auto-fill redaman serat (tetap dapat diubah manual), penyimpanan permanen di settings, perbaikan parsing locale desimal, serta dukungan Refresh massal langsung ke tabel yang sudah ada di gambar.",
+        "Fitur Baru — 4 Parameter Validasi Pra-Export KMZ Tambahan: Pengecekan keberadaan Label Jarak Span (FTTH-SPAN-LABEL), pengecekan Nama Jalan & template placeholder, pengecekan kelengkapan Tabel FAT & FDT, serta deteksi objek pada layer mencurigakan/tidak sesuai (Layer 0, Defpoints, mismatch ukuran blok tiang vs layer, polyline tertutup di layer kabel, label tiang salah layer).",
+        "Perbaikan Presisi — Zoom to Object Error & Marker QA Kontras Tinggi: Memperbaiki transformasi koordinat WCS ke DCS (ViewTarget, ViewDirection, ViewTwist), auto-switch ke ModelSpace, highlight entitas, target reticle temporer (TransientManager), serta warna teks penanda QA default Kuning (ACI 2) agar sangat jelas di layar AutoCAD.",
+        "Perbaikan Stabilitas — In-App Ephemeral Auto-Updater: Memperbaiki dialog notifikasi pembaruan WPF di AutoCAD agar tampil stabil (tidak berkedip/menghilang cepat) dan langsung mengunduh & memasang update secara otomatis.",
+        "Termasuk seluruh fitur r40: Dual KMZ Export (Metadata + _clean.kmz Purger), Validasi Boundary Cluster, perbaikan klasifikasi & warna Tiang Existing (#FFFFFF), serta Kapasitas Splitter FAT untuk simbol KMZ."
       ],
       "mandatory_update": false
     },
