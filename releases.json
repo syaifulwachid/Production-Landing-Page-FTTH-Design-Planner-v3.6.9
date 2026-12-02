@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-11-29T05:50:00Z",
+  "last_updated": "2026-12-02T14:04:20Z",
   "products": {
     "ftth_design_planner": {
       "name": "FTTH Design Planner",
-      "latest_version": "3.6.9.39",
-      "display_version": "v3.6.9 (r39)",
-      "release_date": "2026-11-29",
-      "download_url": "https://drive.google.com/file/d/11AIlboKDXnmYTClUlkCTe47kpHWxZmwO/view?usp=sharing",
+      "latest_version": "3.6.9.40",
+      "display_version": "v3.6.9 (r40)",
+      "release_date": "2026-12-02",
+      "download_url": "https://drive.google.com/file/d/1nAtJlcDwg_e3sFkl9vtygS4QV5Spnsis/view?usp=sharing",
       "changelog": [
-        "Fitur Baru — In-App Ephemeral Auto-Updater (Radial Menu Style): Unduh dan instal pembaruan langsung dari jendela notifikasi aplikasi lengkap dengan indikator progress bar real-time tanpa menyisakan file offline installer di komputer pengguna.",
-        "Fitur Baru — Parameter Kapasitas Splitter FAT untuk Simbol KMZ: Pengaturan khusus warna simbol segitiga FAT (triangle.png) pada hasil export KMZ berdasarkan jenis kapasitas splitter FAT (FAT 16 Core / 1:16 = Kuning #FFFF00, FAT 8 Core / 1:8 = Hijau #00FF00, serta 24/32/48 Core).",
-        "Fitur Baru — Direct Homepass Text pada Import Point: Opsi memasukkan titik point KMZ revisi langsung menjadi teks nomor homepass (FTTH-NOMOR-RUMAH) dari label point KMZ tanpa mengubah koordinat titik maupun nomor homepass.",
-        "Fitur Baru — Real-Time Shrink-Only Auto-Fit Homepass Text: Teks nomor homepass panjang yang melewati kotak percil (FTTH-PERCIL) otomatis diperkecil hingga pas di dalam kotak percil.",
-        "Fitur Baru — Auto-Group KMZ FAT Area & Re-Boundary Pulau Kotak Percil (Margin 1m): Mengelompokkan nomor homepass otomatis berdasarkan boundary FAT Area KMZ lalu membuat ulang boundary FAT AREA mengikuti pulau-pulau kotak percil tertutup dengan margin 1 meter."
+        "Fitur Baru — Dual KMZ Export (Metadata + KMZ Clean Purger): Opsi menghasilkan 2 file KMZ sekaligus dalam 1 klik: versi standar dengan metadata CAD dan versi _clean.kmz tanpa ExtendedData/metadata berstandar Google Earth Pro (engine KMZ Metadata Purger) yang siap langsung lolos Web Validator.",
+        "Fitur Baru — Validasi Pra-Export KMZ (Preflight QA & Parameter Kontrak): Otomatis memeriksa keberadaan BOUNDARY CLUSTER, tiang duplikat, slack hanger duplikat, tiang tanpa label, kesesuaian label kontrak tiang (Baru vs Existing EMR/Partner), konflik folder/layer tiang (dilengkapi Auto-Fix & Zoom to Object), serta FAT tanpa tiang (Check Pole) sebelum export KMZ.",
+        "Perbaikan Kritis — Klasifikasi & Warna Tiang Existing KMZ Mode Cluster: Memperbaiki bug pembacaan XData 'EXISTING POLE EMR' dan pairing 1-to-1 blok tiang sehingga seluruh tiang existing kini otomatis masuk ke folder EXISTING POLE dengan simbol putih (#FFFFFF, scale 0.8, 100%) dan tidak lagi tertukar menjadi hijau (NEW POLE 7-4).",
+        "Fitur Baru — In-App Ephemeral Auto-Updater (Radial Menu Style): Unduh dan instal pembaruan langsung dari notifikasi aplikasi lengkap dengan progress bar real-time tanpa menyisakan file offline installer di komputer pengguna.",
+        "Fitur Baru — Parameter Kapasitas Splitter FAT untuk Simbol KMZ & Default Export Ringkas: Pengaturan khusus warna simbol segitiga FAT (16 Core = Kuning #FFFF00, 8 Core = Hijau #00FF00, serta 24/32/48 Core) serta default Export SHP & BOQ tidak tercentang agar export KMZ lebih cepat."
       ],
       "mandatory_update": false
     },
