@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-13T06:51:00Z",
+  "last_updated": "2026-12-13T12:06:00Z",
   "products": {
     "ftth_design_planner": {
       "name": "FTTH Design Planner",
-      "latest_version": "3.6.9.42",
-      "display_version": "v3.6.9 (r42)",
+      "latest_version": "3.6.9.43",
+      "display_version": "v3.6.9 (r43)",
       "release_date": "2026-12-13",
-      "download_url": "https://drive.google.com/file/d/17hIFQyVpv9oIaICTwddO7Xe5tTm2r9PT/view?usp=sharing",
+      "download_url": "https://drive.google.com/file/d/1SbtjtmCb5nUCmphuvXMTuyeVmDvzDR8M/view?usp=sharing",
       "changelog": [
-        "Fitur Baru — House Parcel Boundary Generator v2 (Outward Cover Percil + Anti-Overlap Simetris): Boundary pulau FAT AREA kini dapat di-offset keluar menutupi kotak percil rumah (input Offset manual, default 2.0m) dengan jarak celah wajib minimal 1.0m yang mundur simetris (0.5m + 0.5m) antar boundary tetangga — konsisten meskipun di-generate satu per satu.",
-        "Fitur Baru — Mode Solid Island (Gabung Pulau Utuh) & Kehalusan Lekukan (Chaikin Smoothing 0-3): Blok-blok percil tanpa penghalang dalam 1 grup kini otomatis menyatu menjadi 1 pulau utuh tanpa jembatan tipis, dilengkapi pengaturan kehalusan lekukan organik yang aman 100% dari overlap.",
-        "Fitur Baru — Dukungan Batch SELECTSIMILAR + Live Toast Loading Bar: Pilih seluruh teks homepass via SELECTSIMILAR lalu klik Generate Boundary untuk memproses banyak grup sekaligus tanpa freeze, lengkap dengan indikator progres real-time.",
-        "Perbaikan Keamanan Lisensi & Bundling: Proteksi atomic LockService + CacheService anti-akumulasi durasi ganda saat approval Telegram serta validasi ketat anti-klaim paket Single pada Bundling KMZ Converter."
+        "Fitur Baru — Aset Kapasitas Besar (FDT 144C & Joint Closure 288C): Penambahan simbol resmi FDT 144C (tulisan 144, layer FTTH-FDT144) dan JC 288 (tulisan 288, layer FTTH-CLOSURE-288) untuk desain Subfeeder & Main Feeder.",
+        "Fitur Baru — Skenario Lengkap Aset Existing (Sharing FDT, Closure Existing, Slack Hanger Existing): Tersedia tombol, block, dan layer terpisah per kapasitas (FDT 48/72/144 Ext, JC 24/48/144/288 Ext, Slack Hanger Ext) berwarna Putih (ACI 7) di CAD & Putih (#FFFFFF) di KMZ tanpa mengganggu warna simbol Baru.",
+        "Sinkronisasi Cerdas BOQ & Summary: FDT Existing, Closure Existing, dan Slack Hanger Existing tidak dihitung pengadaan unit/besi hanger baru di BOQ, namun gulungan kabel baru pada titik Slack Hanger Existing tetap otomatis dihitung +20 meter.",
+        "Termasuk seluruh fitur r42: House Parcel Boundary Generator v2 (Outward Cover Percil, Anti-Overlap Simetris 1.0m, Solid Island, Chaikin Smoothing 0-3, Batch SELECTSIMILAR + Live Toast Progress)."
       ],
       "mandatory_update": false
     },
