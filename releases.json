@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T12:06:00Z",
+  "last_updated": "2026-12-15T08:45:00Z",
   "products": {
     "ftth_design_planner": {
       "name": "FTTH Design Planner",
@@ -97,6 +97,20 @@
         "Multi-Vendor OTDR Trace Parser (EXFO, Anritsu, ShinewayTech, Yokogawa) dengan QC PASS/FAIL otomatis.",
         "Sistem Lisensi Terintegrasi Telegram Bot & Google Apps Script Web App dengan notifikasi real-time.",
         "Auto-Update Engine cerdas (Google Web App & GitHub Releases fallback) dengan prompt konfirmasi langsung di aplikasi."
+      ],
+      "mandatory_update": false
+    },
+    "folder_colorizer_studio": {
+      "name": "Folder Colorizer Studio",
+      "latest_version": "1.0.0.0",
+      "display_version": "v1.0.0",
+      "release_date": "2026-12-15",
+      "download_url": "https://drive.google.com/file/d/1gOuWvOdQbm1DGTEfaqqlJCljUNWbW6jC/view?usp=drivesdk",
+      "changelog": [
+        "Rilis perdana Folder Colorizer Studio (Gratis / Freeware) dari SWD Soft Developer.",
+        "Pewarnaan ikon folder Windows instan dengan 3 gaya ikon: Flat Modern, Fluent Rounded (Win 11), dan Windows System.",
+        "Kompatibel penuh dengan Windows Explorer, OneCommander (mode native & Dark/Light pack), FTTH Pipeline Master, serta Folder Colorizer 2.",
+        "Menu klik kanan cascading tanpa hak Administrator dan tanpa DLL C++."
       ],
       "mandatory_update": false
     }
