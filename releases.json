@@ -1,17 +1,18 @@
 {
-  "last_updated": "2026-12-15T08:45:00Z",
+  "last_updated": "2026-12-19T08:45:00Z",
   "products": {
     "ftth_design_planner": {
       "name": "FTTH Design Planner",
-      "latest_version": "3.6.9.43",
-      "display_version": "v3.6.9 (r43)",
-      "release_date": "2026-12-13",
-      "download_url": "https://drive.google.com/file/d/1SbtjtmCb5nUCmphuvXMTuyeVmDvzDR8M/view?usp=sharing",
+      "latest_version": "3.6.9.44",
+      "display_version": "v3.6.9 (r44)",
+      "release_date": "2026-12-19",
+      "download_url": "https://drive.google.com/file/d/1k41LrXQ97NUnIH7o9WaJbqOPmHlx_v7A/view?usp=sharing",
       "changelog": [
-        "Fitur Baru — Aset Kapasitas Besar (FDT 144C & Joint Closure 288C): Penambahan simbol resmi FDT 144C (tulisan 144, layer FTTH-FDT144) dan JC 288 (tulisan 288, layer FTTH-CLOSURE-288) untuk desain Subfeeder & Main Feeder.",
-        "Fitur Baru — Skenario Lengkap Aset Existing (Sharing FDT, Closure Existing, Slack Hanger Existing): Tersedia tombol, block, dan layer terpisah per kapasitas (FDT 48/72/144 Ext, JC 24/48/144/288 Ext, Slack Hanger Ext) berwarna Putih (ACI 7) di CAD & Putih (#FFFFFF) di KMZ tanpa mengganggu warna simbol Baru.",
-        "Sinkronisasi Cerdas BOQ & Summary: FDT Existing, Closure Existing, dan Slack Hanger Existing tidak dihitung pengadaan unit/besi hanger baru di BOQ, namun gulungan kabel baru pada titik Slack Hanger Existing tetap otomatis dihitung +20 meter.",
-        "Termasuk seluruh fitur r42: House Parcel Boundary Generator v2 (Outward Cover Percil, Anti-Overlap Simetris 1.0m, Solid Island, Chaikin Smoothing 0-3, Batch SELECTSIMILAR + Live Toast Progress)."
+        "Mode Default Baru — Boundary FAT 'Clean — Minim Vertex (KMZ)': Algoritma penyederhanaan poligon cerdas dengan pelindung percil & gap simetris 1.0m, menghasilkan boundary FAT rapi minim titik vertex sehingga sangat mudah direvisi di Google Earth Pro (standar MyRepublic).",
+        "Penyempurnaan Street View & Coordinate Finder: Mode 'Clean View: ON/OFF' & 'Map: ON/OFF' untuk menyembunyikan overlay dan mini-map Google Maps, tampilan nama jalan langsung di bar atas dengan tombol 1-klik 'Copy' ke clipboard, auto-open Street View saat klik Locate CAD, perbaikan tombol Enter tanpa error 'Invalid point', serta kotak pencarian koordinat lebih proporsional.",
+        "Tema UI & Muscle Memory Upgrade: Perbaikan kontras hover seluruh tombol gelap agar teks putih tetap tajam (ramah rekaman tutorial), 6 tab utama berkode warna unik, serta auto-fit teks tombol responsif saat panel dipersempit.",
+        "Standarisasi Ekspor KMZ Aset Existing: Seluruh Joint Closure Existing, Slack Hanger Existing, dan FDT Existing kini tampil Putih (#FFFFFF) di KMZ lengkap dengan awalan 'EXT.' pada mode Subfeeder maupun Cluster/APD-ABD.",
+        "Installer DaviInstaller v3.6.9.44 Terproteksi: Self-contained single-file (tanpa perlu install .NET 9 Runtime manual), auto-close AutoCAD dengan peringatan + opsi buka ulang otomatis, serta proteksi penuh Obfuscar & AES-256-GCM."
       ],
       "mandatory_update": false
     },
