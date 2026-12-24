@@ -1,18 +1,17 @@
 {
-  "last_updated": "2026-12-19T08:45:00Z",
+  "last_updated": "2026-12-24T09:15:00Z",
   "products": {
     "ftth_design_planner": {
       "name": "FTTH Design Planner",
-      "latest_version": "3.6.9.44",
-      "display_version": "v3.6.9 (r44)",
-      "release_date": "2026-12-19",
-      "download_url": "https://drive.google.com/file/d/1k41LrXQ97NUnIH7o9WaJbqOPmHlx_v7A/view?usp=sharing",
+      "latest_version": "3.6.9.45",
+      "display_version": "v3.6.9 (r45)",
+      "release_date": "2026-12-24",
+      "download_url": "https://drive.google.com/file/d/1IsayoJbqhfGWFRs_yD5CFOVw2Zi9LgKr/view?usp=sharing",
       "changelog": [
-        "Mode Default Baru — Boundary FAT 'Clean — Minim Vertex (KMZ)': Algoritma penyederhanaan poligon cerdas dengan pelindung percil & gap simetris 1.0m, menghasilkan boundary FAT rapi minim titik vertex sehingga sangat mudah direvisi di Google Earth Pro (standar MyRepublic).",
-        "Penyempurnaan Street View & Coordinate Finder: Mode 'Clean View: ON/OFF' & 'Map: ON/OFF' untuk menyembunyikan overlay dan mini-map Google Maps, tampilan nama jalan langsung di bar atas dengan tombol 1-klik 'Copy' ke clipboard, auto-open Street View saat klik Locate CAD, perbaikan tombol Enter tanpa error 'Invalid point', serta kotak pencarian koordinat lebih proporsional.",
-        "Tema UI & Muscle Memory Upgrade: Perbaikan kontras hover seluruh tombol gelap agar teks putih tetap tajam (ramah rekaman tutorial), 6 tab utama berkode warna unik, serta auto-fit teks tombol responsif saat panel dipersempit.",
-        "Standarisasi Ekspor KMZ Aset Existing: Seluruh Joint Closure Existing, Slack Hanger Existing, dan FDT Existing kini tampil Putih (#FFFFFF) di KMZ lengkap dengan awalan 'EXT.' pada mode Subfeeder maupun Cluster/APD-ABD.",
-        "Installer DaviInstaller v3.6.9.44 Terproteksi: Self-contained single-file (tanpa perlu install .NET 9 Runtime manual), auto-close AutoCAD dengan peringatan + opsi buka ulang otomatis, serta proteksi penuh Obfuscar & AES-256-GCM."
+        "Fitur Baru Auto-Splicing Diagram & FDT Info Generator (FSCH): Pembuatan otomatis skematik penyambungan kabel FO 24C/36C/48C campuran per FDT + frame kuning terpisah FDT Info 48/72 siap plot Layout, splitter dinamis (Segitiga/Kotak, 1:8/1:4, Dedicated/Shared), Auto-OrthoConnect bebas tumpuk dengan reposisi cerdas, trim kabel presisi sejajar FAT terakhir, serta tabel alokasi core CAD native.",
+        "Upgrade Auto Route Cable Generator (PRO) & Pre-Flight Diagnostics (FTTH_AUTO_ROUTE_PREFLIGHT): Dukungan area isolasi, kapasitas FDT 144C, arah polyline FDT->downstream terjamin untuk Cable Flow, dan penulisan metadata FTTH_DESIGN XData otomatis.",
+        "FDP Studio Hybrid Ribbon & 17-View Inspector + Fitur Produktivitas Baru: Interactive Cable Label Box + Leader + Rotation Jig (FCL), Cable Flow 12-Core TIA-598 Overlay (FCF), Smart Action Bar (FSB), Layer Manager Grup A–M (FLM), Batch Regex (FREGEX), dan Quick Search (FQ / Ctrl+Shift+K).",
+        "Integrasi MCP Bridge v45 & Penguatan Keamanan Anti-REA: Dukungan tool baru pada In-CAD AI Assistant (AUTO_ROUTE_PREFLIGHT, FSCH, FCL, FCF), kuncian lisensi menyeluruh untuk seluruh perintah CAD, Modern Studio, Street Naming Engine & MCP Bridge, serta proteksi Obfuscar & installer DaviInstaller AES-256-GCM."
       ],
       "mandatory_update": false
     },
