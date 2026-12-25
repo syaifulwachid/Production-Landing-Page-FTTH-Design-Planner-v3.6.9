@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T09:15:00Z",
+  "last_updated": "2026-12-25T05:35:00Z",
   "products": {
     "ftth_design_planner": {
       "name": "FTTH Design Planner",
@@ -86,17 +86,16 @@
     },
     "fiberdocs": {
       "name": "FiberDocs - FTTH Automated Documentation Platform",
-      "latest_version": "3.0.0.0",
-      "display_version": "v3.0.0",
-      "release_date": "2026-11-22",
-      "download_url": "https://github.com/syaifulwachid/FiberDocs/releases/latest",
+      "latest_version": "3.5.0.0",
+      "display_version": "v3.5.0",
+      "release_date": "2026-12-25",
+      "download_url": "https://drive.google.com/file/d/1eIlhf9eSgGa7EQEEraX6re_a9XMvLVT9/view?usp=drivesdk",
       "changelog": [
-        "Rilis perdana FiberDocs v3.0: Enterprise Automated Acceptance Test Procedure (ATP) Documentation Platform.",
-        "Generator dokumen PDF ATP FTTH 55 halaman persis standar Telco: Cover, Lembar Pengesahan, Rekapitulasi, Matrix Foto Evidence (136 slot), dan Trace OTDR (26 uji).",
-        "WhatsApp Photo Organizer dengan Auto-Detection, Slot Mapping, dan visual badge validasi.",
-        "Multi-Vendor OTDR Trace Parser (EXFO, Anritsu, ShinewayTech, Yokogawa) dengan QC PASS/FAIL otomatis.",
-        "Sistem Lisensi Terintegrasi Telegram Bot & Google Apps Script Web App dengan notifikasi real-time.",
-        "Auto-Update Engine cerdas (Google Web App & GitHub Releases fallback) dengan prompt konfirmasi langsung di aplikasi."
+        "FiberDocs Enterprise v3.5.0: Command Center 8-Tab terpadu untuk manajemen proyek FTTH, Master Organisasi & Tim, Paket Kerja Subkon, Organizer Foto/KMZ/OTDR, Impor ZIP Mobile, Inspeksi QC, hingga Produksi ATP OPM/CW & BAST.",
+        "Impor Desain APD/ABD (.KMZ/.KML) otomatis membentuk kontainer FDT/Line/FAT beserta folder kerja lokal, dilengkapi Photo Organizer WhatsApp, slider redaman OPM presisi, dan watermark lapangan.",
+        "Dukungan Multi-Template Operator (FiberHome & BMI) dengan cetak PDF ATP OPM, ATP Civil Work, Berita Acara Splitter/Kunci, Punch List, Sertifikat BAST berlogo, serta opsi Merge PDF Report OTDR otomatis.",
+        "Multi-Vendor OTDR (.SOR) Parser (EXFO, Anritsu, ShinewayTech, Yokogawa) dilengkapi grafik trace resolusi tinggi dan QC Cross-Check konsistensi jarak terhadap peta ABD.",
+        "Installer DaviInstaller v3.5.0 Terproteksi: Offline installer siap pakai dengan proteksi Obfuscar & enkripsi AES-256-GCM, serta aktivasi lisensi QRIS & Telegram otomatis."
       ],
       "mandatory_update": false
     },
