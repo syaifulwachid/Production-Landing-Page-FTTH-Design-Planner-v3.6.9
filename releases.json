@@ -95,6 +95,7 @@
         "Impor Desain APD/ABD (.KMZ/.KML) otomatis membentuk kontainer FDT/Line/FAT beserta folder kerja lokal, dilengkapi Photo Organizer WhatsApp, slider redaman OPM presisi, dan watermark lapangan.",
         "Dukungan Multi-Template Operator (FiberHome & BMI) dengan cetak PDF ATP OPM, ATP Civil Work, Berita Acara Splitter/Kunci, Punch List, Sertifikat BAST berlogo, serta opsi Merge PDF Report OTDR otomatis.",
         "Multi-Vendor OTDR (.SOR) Parser (EXFO, Anritsu, ShinewayTech, Yokogawa) dilengkapi grafik trace resolusi tinggi dan QC Cross-Check konsistensi jarak terhadap peta ABD.",
+        "Dukungan 2 Bahasa (Indonesia & Inggris) Live Switch tanpa restart pada seluruh antarmuka aplikasi, EULA installer, watermark foto, dan dokumen PDF output (BAST, ATP CW, ATP OPM).",
         "Installer DaviInstaller v3.5.0 Terproteksi: Offline installer siap pakai dengan proteksi Obfuscar & enkripsi AES-256-GCM, serta aktivasi lisensi QRIS & Telegram otomatis."
       ],
       "mandatory_update": false
