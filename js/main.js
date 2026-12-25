@@ -410,37 +410,37 @@ const PRODUCT_GALLERIES = {
     badgeColor: "text-emerald-400 bg-emerald-500/20 border-emerald-500/40",
     images: [
       {
-        src: "assets/screenshots/fiberdocs/01_fiberdocs_main_dashboard.png",
+        src: "assets/screenshots/fiberdocs/01_fiberdocs_main_dashboard.png?v=350",
         title: "1. Dashboard Command Center — Alur Kerja 6 Tahap & Dual-Bahasa (ID | EN)",
         desc: "Pusat komando proyek FTTH dengan navigasi 6 tahap end-to-end, kartu KPI real-time (Proyek Aktif, Aset FDT/FAT/Tiang, Foto Pending QC, Punch List, BAST), daftar kluster aktif, serta pengalih bahasa instan ID | EN tanpa restart."
       },
       {
-        src: "assets/screenshots/fiberdocs/02_project_and_subcon_setup.png",
+        src: "assets/screenshots/fiberdocs/02_project_and_subcon_setup.png?v=350",
         title: "2. Project & Subcon Setup — Identitas Kontrak, Logo & Paket Kerja Subkon",
         desc: "Konfigurasi lengkap identitas proyek (WO/SPK, PO, Cluster ID, OLT, FDT, Homepass), pemilihan profil template multi-operator (FiberHome & BMI), branding logo Vendor/Customer, foto cover standby CW & OPM, serta manajemen pihak terkait dan paket kerja subkontraktor."
       },
       {
-        src: "assets/screenshots/fiberdocs/03_photo_evidence_and_otdr_organizer.png",
+        src: "assets/screenshots/fiberdocs/03_photo_evidence_and_otdr_organizer.png?v=350",
         title: "3. Photo, KMZ & OTDR Organizer — Impor APD/ABD & Panel Metadata OPM",
         desc: "Impor file desain Google Earth (.KMZ/.KML) untuk membentuk kontainer FDT/Line/FAT secara otomatis, inbox foto WhatsApp dengan drag & drop, panel metadata OPM dengan slider presisi ±0.01 dBm, auto-approve QC, burn watermark, serta mode OTDR (.SOR) & cek konsistensi ABD."
       },
       {
-        src: "assets/screenshots/fiberdocs/04_mobile_zip_import.png",
+        src: "assets/screenshots/fiberdocs/04_mobile_zip_import.png?v=350",
         title: "4. Mobile ZIP Import — Validasi SHA-256 & Karantina Paket FiberDocs Mobile",
         desc: "Impor paket foto lapangan (Paket_ATP_*.zip) dari aplikasi FiberDocs Mobile dengan pemindaian integritas SHA-256, pratinjau hasil validasi dan karantina metadata, penautan langsung ke paket kerja subkon, serta riwayat impor lengkap."
       },
       {
-        src: "assets/screenshots/fiberdocs/05_qc_inspection.png",
+        src: "assets/screenshots/fiberdocs/05_qc_inspection.png?v=350",
         title: "5. Photo Inspection & QC — Inspektor Visual, GPS, SHA-256 & Koreksi Slot",
         desc: "Verifikasi keaslian foto eviden secara visual lengkap dengan koordinat GPS, checksum SHA-256, nilai redaman dBm, aksi Setujui/Tolak dengan catatan revisi teknisi, persetujuan massal foto asli, serta koreksi salah pilih slot berjejak audit."
       },
       {
-        src: "assets/screenshots/fiberdocs/06_atp_approval_and_bast.png",
+        src: "assets/screenshots/fiberdocs/06_atp_approval_and_bast.png?v=350",
         title: "6. ATP, Approval & BAST — Produksi PDF ATP OPM/CW, OTDR Merge & Handover",
         desc: "Produksi dokumen PDF ATP OPM dan ATP Civil Work dengan opsi Merge Report PDF OTDR otomatis, pelacakan revisi permanen SHA-256, matriks persetujuan tanda tangan, pengiriman transmittal, hingga penerbitan Sertifikat BAST berlogo dalam Bahasa Indonesia maupun Inggris."
       },
       {
-        src: "assets/screenshots/fiberdocs/07_master_org_and_team.png",
+        src: "assets/screenshots/fiberdocs/07_master_org_and_team.png?v=350",
         title: "7. Master Organizations & Team — Direktori Perusahaan & Penandatangan",
         desc: "Pengelolaan master data badan hukum Customer/Operator, Main Vendor, dan Subkontraktor beserta logo perusahaan, direktori personel proyek & penandatangan ATP/BAST, serta katalog profil template dokumen dan standar ambang optik terdaftar."
       }
