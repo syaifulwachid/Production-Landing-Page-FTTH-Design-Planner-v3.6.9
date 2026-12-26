@@ -405,7 +405,7 @@ const PRODUCT_GALLERIES = {
     ]
   },
   fiberdocs: {
-    name: "FiberDocs Enterprise v3.5.0",
+    name: "FiberDocs Enterprise v3.5.1",
     badge: "AUTOMATED ATP DOCUMENTATION PLATFORM • ID & EN",
     badgeColor: "text-emerald-400 bg-emerald-500/20 border-emerald-500/40",
     images: [

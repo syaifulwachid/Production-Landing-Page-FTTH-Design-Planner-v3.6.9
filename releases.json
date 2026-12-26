@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T05:35:00Z",
+  "last_updated": "2026-12-26T07:40:00Z",
   "products": {
     "ftth_design_planner": {
       "name": "FTTH Design Planner",
@@ -86,17 +86,16 @@
     },
     "fiberdocs": {
       "name": "FiberDocs - FTTH Automated Documentation Platform",
-      "latest_version": "3.5.0.0",
-      "display_version": "v3.5.0",
-      "release_date": "2026-12-25",
-      "download_url": "https://drive.google.com/file/d/1eIlhf9eSgGa7EQEEraX6re_a9XMvLVT9/view?usp=drivesdk",
+      "latest_version": "3.5.1.0",
+      "display_version": "v3.5.1",
+      "release_date": "2026-12-26",
+      "download_url": "https://drive.google.com/file/d/1rfpTXkYChRCxJPYCE9Dlo5Nq0uzve2-2/view?usp=drivesdk",
       "changelog": [
-        "FiberDocs Enterprise v3.5.0: Command Center 8-Tab terpadu untuk manajemen proyek FTTH, Master Organisasi & Tim, Paket Kerja Subkon, Organizer Foto/KMZ/OTDR, Impor ZIP Mobile, Inspeksi QC, hingga Produksi ATP OPM/CW & BAST.",
-        "Impor Desain APD/ABD (.KMZ/.KML) otomatis membentuk kontainer FDT/Line/FAT beserta folder kerja lokal, dilengkapi Photo Organizer WhatsApp, slider redaman OPM presisi, dan watermark lapangan.",
-        "Dukungan Multi-Template Operator (FiberHome & BMI) dengan cetak PDF ATP OPM, ATP Civil Work, Berita Acara Splitter/Kunci, Punch List, Sertifikat BAST berlogo, serta opsi Merge PDF Report OTDR otomatis.",
-        "Multi-Vendor OTDR (.SOR) Parser (EXFO, Anritsu, ShinewayTech, Yokogawa) dilengkapi grafik trace resolusi tinggi dan QC Cross-Check konsistensi jarak terhadap peta ABD.",
-        "Dukungan 2 Bahasa (Indonesia & Inggris) Live Switch tanpa restart pada seluruh antarmuka aplikasi, EULA installer, watermark foto, dan dokumen PDF output (BAST, ATP CW, ATP OPM).",
-        "Installer DaviInstaller v3.5.0 Terproteksi: Offline installer siap pakai dengan proteksi Obfuscar & enkripsi AES-256-GCM, serta aktivasi lisensi QRIS & Telegram otomatis."
+        "FiberDocs Enterprise v3.5.1: Perbaikan keamanan aktivasi & perpanjangan lisensi (anti false-positive auto-aktivasi saat early renewal) serta penegakan approval Telegram Admin yang lebih ketat.",
+        "Skema Lisensi Asimetris PC Include Mobile: Setiap pembelian lisensi FiberDocs PC berhak klaim 1 perangkat Companion Mobile gratis menggunakan Machine ID PC, ID Pembelian / Order ID PC (FIBERDOCS-ORD-...), atau License ID PC (LIC-...).",
+        "Presisi Durasi Kalender & Proteksi Server: Perhitungan masa aktif bulanan/tahunan berbasis bulan kalender akurat (1/3/6/12 bulan + 14 hari), proteksi anti-double-approve, dan cascade extend otomatis ke Companion Mobile.",
+        "Penyelarasan Kontrak Paket ZIP v2.0 dengan FiberDocs Mobile v3.5 (metadata ProjectCode, WorkOrderRef, ContractRef, TargetHomepass, ExcludedSimulatedCount, & OriginalsIncludedCount).",
+        "Installer DaviInstaller v3.5.1 Terproteksi: Offline installer siap pakai dengan proteksi Obfuscar & enkripsi AES-256-GCM, serta aktivasi lisensi QRIS & Telegram otomatis."
       ],
       "mandatory_update": false
     },
