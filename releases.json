@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T07:40:00Z",
+  "last_updated": "2026-12-26T08:00:00Z",
   "products": {
     "ftth_design_planner": {
       "name": "FTTH Design Planner",
@@ -96,6 +96,21 @@
         "Presisi Durasi Kalender & Proteksi Server: Perhitungan masa aktif bulanan/tahunan berbasis bulan kalender akurat (1/3/6/12 bulan + 14 hari), proteksi anti-double-approve, dan cascade extend otomatis ke Companion Mobile.",
         "Penyelarasan Kontrak Paket ZIP v2.0 dengan FiberDocs Mobile v3.5 (metadata ProjectCode, WorkOrderRef, ContractRef, TargetHomepass, ExcludedSimulatedCount, & OriginalsIncludedCount).",
         "Installer DaviInstaller v3.5.1 Terproteksi: Offline installer siap pakai dengan proteksi Obfuscar & enkripsi AES-256-GCM, serta aktivasi lisensi QRIS & Telegram otomatis."
+      ],
+      "mandatory_update": false
+    },
+    "fiberdocs_mobile": {
+      "name": "FiberDocs Mobile (Android APK)",
+      "latest_version": "3.5.0.0",
+      "display_version": "v3.5",
+      "release_date": "2026-12-26",
+      "download_url": "https://drive.google.com/file/d/1773KmP4HWFdMdW9ZJlxgn6rszFHzHD7g/view?usp=drivesdk",
+      "changelog": [
+        "Foto eviden lapangan & watermark GPS otomatis siap audit ATP (dengan penyimpanan SQLite lokal offline-first).",
+        "Dukungan buka langsung file desain KMZ / KML dari WhatsApp untuk menyiapkan kontainer proyek secara instan.",
+        "Ekspor paket ZIP v2.0 terverifikasi SHA-256 yang kompatibel langsung dengan FiberDocs PC Desktop v3.5.1.",
+        "Dukungan multi-bahasa Indonesia & Inggris (ID / EN) live-switch langsung dari layar aplikasi.",
+        "Klaim gratis Companion Mobile dari lisensi FiberDocs PC aktif menggunakan Machine ID PC, Order ID (FIBERDOCS-ORD-...), atau License ID (LIC-...)."
       ],
       "mandatory_update": false
     },
