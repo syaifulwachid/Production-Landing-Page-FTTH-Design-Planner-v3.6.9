@@ -17,7 +17,7 @@ const CONFIG = {
    ========================================================================== */
 const PRODUCT_GALLERIES = {
   planner: {
-    name: "FTTH Design Planner v3.6.9",
+    name: "FTTH Design Planner v3.6.9 (r46)",
     badge: "CORE FLAGSHIP CAD TOOL",
     badgeColor: "text-cyan-400 bg-blue-500/20 border-cyan-500/40",
     images: [

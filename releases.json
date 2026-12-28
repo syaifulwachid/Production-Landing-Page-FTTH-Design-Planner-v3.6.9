@@ -1,17 +1,18 @@
 {
-  "last_updated": "2026-12-26T08:00:00Z",
+  "last_updated": "2026-12-28T00:35:00Z",
   "products": {
     "ftth_design_planner": {
       "name": "FTTH Design Planner",
-      "latest_version": "3.6.9.45",
-      "display_version": "v3.6.9 (r45)",
-      "release_date": "2026-12-24",
-      "download_url": "https://drive.google.com/file/d/1IsayoJbqhfGWFRs_yD5CFOVw2Zi9LgKr/view?usp=sharing",
+      "latest_version": "3.6.9.46",
+      "display_version": "v3.6.9 (r46)",
+      "release_date": "2026-12-28",
+      "download_url": "https://drive.google.com/file/d/1tKv0uVQvsWcER7VXjJa1bPUGVZBQZyfi/view?usp=drivesdk",
+      "sha256": "7013ddcf8b414aaa27b78b5f6e21a4707aa7058c3cb5e3a8e4d8cca4760e3199",
       "changelog": [
-        "Fitur Baru Auto-Splicing Diagram & FDT Info Generator (FSCH): Pembuatan otomatis skematik penyambungan kabel FO 24C/36C/48C campuran per FDT + frame kuning terpisah FDT Info 48/72 siap plot Layout, splitter dinamis (Segitiga/Kotak, 1:8/1:4, Dedicated/Shared), Auto-OrthoConnect bebas tumpuk dengan reposisi cerdas, trim kabel presisi sejajar FAT terakhir, serta tabel alokasi core CAD native.",
-        "Upgrade Auto Route Cable Generator (PRO) & Pre-Flight Diagnostics (FTTH_AUTO_ROUTE_PREFLIGHT): Dukungan area isolasi, kapasitas FDT 144C, arah polyline FDT->downstream terjamin untuk Cable Flow, dan penulisan metadata FTTH_DESIGN XData otomatis.",
-        "FDP Studio Hybrid Ribbon & 17-View Inspector + Fitur Produktivitas Baru: Interactive Cable Label Box + Leader + Rotation Jig (FCL), Cable Flow 12-Core TIA-598 Overlay (FCF), Smart Action Bar (FSB), Layer Manager Grup A–M (FLM), Batch Regex (FREGEX), dan Quick Search (FQ / Ctrl+Shift+K).",
-        "Integrasi MCP Bridge v45 & Penguatan Keamanan Anti-REA: Dukungan tool baru pada In-CAD AI Assistant (AUTO_ROUTE_PREFLIGHT, FSCH, FCL, FCF), kuncian lisensi menyeluruh untuk seluruh perintah CAD, Modern Studio, Street Naming Engine & MCP Bridge, serta proteksi Obfuscar & installer DaviInstaller AES-256-GCM."
+        "Perbaikan Kritis Lisensi & Perpanjangan: Memperbaiki false-positive aktivasi dini saat perpanjangan lisensi aktif serta sinkronisasi penuh tombol Approve Telegram Admin.",
+        "Perbaikan Unduh Peta Satelit (100% Stall Hotfix): Proses pengunduhan dan pemasangan citra satelit kini berjalan mulus di AutoCAD 2021–2027+ tanpa macet di 100%.",
+        "Fitur Baru Pick Lebar Jalan Interaktif (Road Network Studio): Ikon 📏 untuk mengukur lebar jalan langsung dari titik A ke titik B di gambar CAD.",
+        "Peningkatan Keamanan, Performa & Standar Engineering: Enkripsi lokal Windows DPAPI otomatis (lisensi lama tetap terbawa tanpa aktivasi ulang), Optical Budget ITU-T G.984.2, Spatial Grid Index, tema gelap & Quick Bar yang lebih responsif, serta installer terproteksi AES-256-GCM."
       ],
       "mandatory_update": false
     },
