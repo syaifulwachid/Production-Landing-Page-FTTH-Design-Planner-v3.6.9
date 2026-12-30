@@ -1,18 +1,18 @@
 {
-  "last_updated": "2026-12-28T00:35:00Z",
+  "last_updated": "2026-12-30T05:40:00Z",
   "products": {
     "ftth_design_planner": {
       "name": "FTTH Design Planner",
-      "latest_version": "3.6.9.46",
-      "display_version": "v3.6.9 (r46)",
-      "release_date": "2026-12-28",
-      "download_url": "https://drive.google.com/file/d/1tKv0uVQvsWcER7VXjJa1bPUGVZBQZyfi/view?usp=drivesdk",
-      "sha256": "7013ddcf8b414aaa27b78b5f6e21a4707aa7058c3cb5e3a8e4d8cca4760e3199",
+      "latest_version": "3.6.9.47",
+      "display_version": "v3.6.9 (r47)",
+      "release_date": "2026-12-30",
+      "download_url": "https://drive.google.com/file/d/1bsNXiaBko6ti96vqGGGJ36tK8yQc4_lb/view?usp=sharing",
+      "sha256": "ad3f340aed8768abcacd1b0fe420e05055f651b886962b6b7063a50ceb82ec94",
       "changelog": [
-        "Perbaikan Kritis Lisensi & Perpanjangan: Memperbaiki false-positive aktivasi dini saat perpanjangan lisensi aktif serta sinkronisasi penuh tombol Approve Telegram Admin.",
-        "Perbaikan Unduh Peta Satelit (100% Stall Hotfix): Proses pengunduhan dan pemasangan citra satelit kini berjalan mulus di AutoCAD 2021–2027+ tanpa macet di 100%.",
-        "Fitur Baru Pick Lebar Jalan Interaktif (Road Network Studio): Ikon 📏 untuk mengukur lebar jalan langsung dari titik A ke titik B di gambar CAD.",
-        "Peningkatan Keamanan, Performa & Standar Engineering: Enkripsi lokal Windows DPAPI otomatis (lisensi lama tetap terbawa tanpa aktivasi ulang), Optical Budget ITU-T G.984.2, Spatial Grid Index, tema gelap & Quick Bar yang lebih responsif, serta installer terproteksi AES-256-GCM."
+        "Multi-FDT Design Summary Berbasis Skenario Parameter (APD): Tombol 'GEN / UPDATE SUMMARY IN CAD' di tab 5A. SUMMARY & BOQ kini otomatis membuat/memperbarui 1 Summary Keseluruhan (ALL) + Summary tiap-tiap FDT memakai kalkulasi kabel Skenario 1 / Skenario 2 (Slack FDT, Slack FAT & Toleransi %), tidak tertimpa data Real OTDR ABD.",
+        "Proteksi Area Isolasi Per-FDT & Sinkronisasi Seamless APD → ABD In-Place: Summary per-FDT hanya dibuat jika tiap FDT memiliki Area Isolasi (FTTH-ISOLATION-AREA) terpisah disertai notifikasi peringatan yang jelas, serta memakai tag XData seragam agar tabel di Model Space maupun Paper Space Layout langsung ter-update di tempat.",
+        "ABD OTDR Real Measurement Manager & Kendali Mode ABD: Manajer input pengukuran OTDR real lapangan multi-FDT (inject Tabel FAT, Design Summary, & override panjang kabel KMZ), disertai perbaikan kontrol 'Mode ABD Aktif' tanpa auto-centang paksa.",
+        "Peningkatan UX & Installer Terproteksi: Konsistensi preview 'CALCULATE & SHOW SUMMARY' dengan skenario aktif, dialog simpan otomatis ke folder DWG aktif, serta installer DaviInstaller v3.6.9 (r47) terproteksi Obfuscar & enkripsi AES-256-GCM."
       ],
       "mandatory_update": false
     },
