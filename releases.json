@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T05:40:00Z",
+  "last_updated": "2026-12-31T02:16:00Z",
   "products": {
     "ftth_design_planner": {
       "name": "FTTH Design Planner",
@@ -32,18 +32,19 @@
     },
     "kmz_converter": {
       "name": "KMZ To HPDB And BOQ Converter",
-      "latest_version": "4.5.0.0",
-      "display_version": "v4.5 PRO",
-      "release_date": "2026-11-23",
-      "download_url": "https://drive.google.com/file/d/1LVOkI52hLU6Y1feeBXEI8Jwj9cmL_MAE/view?usp=sharing",
+      "latest_version": "4.6.0.0",
+      "display_version": "v4.6 PRO",
+      "release_date": "2026-12-31",
+      "download_url": "https://drive.google.com/file/d/1-xpapGodOpb2iWdPt-EnxJbo5jCYLrt8/view?usp=drivesdk",
+      "sha256": "518d48ed9fc78fd5939da3ef79bbb55945a47224827542c1d6a0fdf34bafd1b4",
       "changelog": [
-        "Auto-Sinkronisasi Cerdas Metadata KMZ & Reverse Geocode: Pengambilan metadata spasial otomatis memadukan integrasi internet OpenStreetMap dan fallback hierarki folder KMZ internal.",
-        "Hierarki Ekstraksi Cluster Name Presisi: Deteksi 3-tier otomatis berurutan dari Deskripsi Root Folder, Deskripsi Child Folder 1-step, hingga Fallback Nama Folder Utama.",
-        "Indikator 3 Warna Asal Data: Visualisasi titik status data (Hijau = Internet Geocode, Ungu Muda = KMZ Internal, Merah = Default / Manual).",
-        "Pencarian & Sinkronisasi Cepat OLT: Input OLT Code kini mendukung pencarian prefix & suffix serta sinkronisasi dinamis ke OLT Hostname secara real-time.",
-        "Manajemen Database OLT Tersimpan: Kemudahan mengelola, mencari, memilih, dan menghapus daftar OLT tersimpan langsung dari UI.",
-        "Deteksi & Auto-Injeksi Deskripsi Kabel: Analisis LineString kabel otomatis dengan penentuan toleransi 5%, slack 20 meter, dan kapasitas core FO (24C, 36C, 48C, 96C) langsung ke file sumber KMZ.",
-        "Davi Installer V4.5 Terproteksi: Clean Install otomatis dengan engine instalasi Davi Studio Flat White Glass terlindungi enkripsi AES-256-GCM & Obfuscar."
+        "Mesin Topologi Spasial KMZ (Dual Mode): Pilihan hitung aksesoris Presisi Lapangan (Topologi KMZ) vs Formula Template Standar (Rasio 30/70), lengkap dengan dukungan kabel Tektok multi-pass serta pemisahan Sling Home Connect vs Long-Span (Clamp 8).",
+        "Perbaikan Formula Template BoQ Cluster & Feeder: Koreksi rumus pondasi tiang 9m & 7m 5\", penghapusan double counting Helical Dead End vs Clamp Buaya, serta perbaikan referensi link sel pada Feeder.",
+        "Pre-Flight Design Audit Spasial Baru: Deteksi otomatis vertex melayang, bentang long span >55m tanpa sling, selisih panjang teks vs geometri KMZ, dan tiang distribusi terisolasi.",
+        "Pre-Setting BoQ Signatory & Tanda Tangan Digital (.PNG): Atur sekali nama PT, Name, ID, tanggal (otomatis/manual), dan file TTD PNG transparan agar langsung terisi otomatis pada BoQ Cluster & Feeder.",
+        "Form Opname Checklist PDF Native Cerdas (Tanpa MS Excel/WPS): Menampilkan FDT + kode & Line, header 2 baris proporsional + keterangan footer, ID tiang lengkap dua-warna, total transparan, baris kosong spare adaptif berbasis deteksi long span per line, label SPV Vendor dinamis dari pre-setting, serta nama file otomatis memakai nama cluster.",
+        "UI Modern Baru & Tema Dark/Light Mode: Zona Drag & Drop langsung, tata letak simetris lebih lega (tombol Output dengan hover tooltip & panel Dokumen Pendukung collapsible), Dashboard Visual vs Log Verbose, dan tema Dark Mode / Light Mode.",
+        "DaviInstaller V4.6 dengan Elevasi Administrator Otomatis: Injeksi manifest requireAdministrator & auto-relaunch UAC saat dibutuhkan sehingga instalasi ke Program Files berjalan lancar tanpa error Access Denied."
       ],
       "mandatory_update": false
     },
